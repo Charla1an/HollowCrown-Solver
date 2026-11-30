@@ -1,0 +1,5 @@
+.directory
+__pycache__/
+*.pyc
+firmware/.pio/
+solver/cube5_solver
