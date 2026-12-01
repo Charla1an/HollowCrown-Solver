@@ -45,15 +45,14 @@ void setup() {
   pinMode(DIR_PIN, OUTPUT);
   pinMode(STEP_PIN, OUTPUT);
   pinMode(EN_PIN, OUTPUT);
-  digitalWrite(EN_PIN, LOW);
+  digitalWrite(EN_PIN, HIGH);
 
   Serial.begin(115200);
 
   Serial.println("READY");
 }
 
-//input {"m":["U","B","L2","D'","L2","R'","D2","B2","U","B2","R'",
-//            "B2","U2","B","U2","B","D","B2","U'","B","L2","U'","D","F2","B'"]}
+//input {"m":["R","R","R'","R2","R"]}
 
 void loop() {
   if (Serial.available()>0) {
@@ -111,11 +110,14 @@ void loop() {
     }
     if (err1==0 && err2==0) {
       Serial.println("INITIALISING");
+      digitalWrite(EN_PIN, LOW);
       for (size_t j=0; j<moves.size(); j++) {
         String mv = moves[j];
-        step(400, mv[1]);
+        step(500, mv[1]);
+        delay(1000);
         if (j==(moves.size()-1)) {
           Serial.println("FINISHED");
+          digitalWrite(EN_PIN, HIGH);
         }
       }
     }
