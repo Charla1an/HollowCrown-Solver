@@ -113,10 +113,10 @@ void loop() {
       digitalWrite(EN_PIN, LOW);
       for (size_t j=0; j<moves.size(); j++) {
         String mv = moves[j];
-        step(500, mv[1]);
+        step(1000, mv[1]);
         delay(1000);
         if (j==(moves.size()-1)) {
-          Serial.println("FINISHED");
+          Serial.println("DONE");
           digitalWrite(EN_PIN, HIGH);
         }
       }
