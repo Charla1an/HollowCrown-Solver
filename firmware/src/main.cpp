@@ -3,7 +3,13 @@
 
 byte constexpr DIR_PIN=2;
 byte constexpr STEP_PIN=3;
-byte constexpr EN_PIN=8;
+
+
+byte constexpr EN_R=8;
+byte constexpr EN_L=9;
+byte constexpr EN_F=10;
+byte constexpr EN_B=11;
+byte constexpr EN_D=12;
 
 JsonDocument doc;
 
@@ -44,15 +50,22 @@ void step(int speed, char turn) {
 void setup() {
   pinMode(DIR_PIN, OUTPUT);
   pinMode(STEP_PIN, OUTPUT);
-  pinMode(EN_PIN, OUTPUT);
-  digitalWrite(EN_PIN, HIGH);
+  pinMode(EN_R, OUTPUT);
+  pinMode(EN_L, OUTPUT);
+  pinMode(EN_F, OUTPUT);
+  pinMode(EN_B, OUTPUT);
+  pinMode(EN_D, OUTPUT);
+  digitalWrite(EN_R, HIGH);
+  digitalWrite(EN_L, HIGH);
+  digitalWrite(EN_F, HIGH);
+  digitalWrite(EN_B, HIGH);
+  digitalWrite(EN_D, HIGH);
 
   Serial.begin(115200);
 
   Serial.println("READY");
 }
 
-//input {"m":["R","R","R'","R2","R"]}
 
 void loop() {
   if (Serial.available()>0) {
@@ -110,14 +123,54 @@ void loop() {
     }
     if (err1==0 && err2==0) {
       Serial.println("INITIALISING");
-      digitalWrite(EN_PIN, LOW);
       for (size_t j=0; j<moves.size(); j++) {
         String mv = moves[j];
+        
+        if (mv[0]=='R') {
+          digitalWrite(EN_R, LOW);
+          digitalWrite(EN_L, HIGH);
+          digitalWrite(EN_F, HIGH);
+          digitalWrite(EN_B, HIGH);
+          digitalWrite(EN_D, HIGH);
+        }
+        else if (mv[0]=='L') {
+          digitalWrite(EN_R, HIGH);
+          digitalWrite(EN_L, LOW);
+          digitalWrite(EN_F, HIGH);
+          digitalWrite(EN_B, HIGH);
+          digitalWrite(EN_D, HIGH);
+        }
+        else if (mv[0]=='F') {
+          digitalWrite(EN_R, HIGH);
+          digitalWrite(EN_L, HIGH);
+          digitalWrite(EN_F, LOW);
+          digitalWrite(EN_B, HIGH);
+          digitalWrite(EN_D, HIGH);
+        }
+        else if (mv[0]=='B') {
+          digitalWrite(EN_R, HIGH);
+          digitalWrite(EN_L, HIGH);
+          digitalWrite(EN_F, HIGH);
+          digitalWrite(EN_B, LOW);
+          digitalWrite(EN_D, HIGH);
+        }
+        else if (mv[0]=='D') {
+          digitalWrite(EN_R, HIGH);
+          digitalWrite(EN_L, HIGH);
+          digitalWrite(EN_F, HIGH);
+          digitalWrite(EN_B, HIGH);
+          digitalWrite(EN_D, LOW);
+        }
+
         step(1000, mv[1]);
         delay(1000);
         if (j==(moves.size()-1)) {
           Serial.println("DONE");
-          digitalWrite(EN_PIN, HIGH);
+          digitalWrite(EN_R, HIGH);
+          digitalWrite(EN_L, HIGH);
+          digitalWrite(EN_F, HIGH);
+          digitalWrite(EN_B, HIGH);
+          digitalWrite(EN_D, HIGH);
         }
       }
     }
