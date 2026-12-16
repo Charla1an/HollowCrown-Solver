@@ -15,7 +15,9 @@ if len(sys.argv) > 1 and sys.argv[1] == "--scramble":
     capture_output=True,
     text=True
   )
+  
   moves = scramble.stdout.strip().split()
+  print(" ".join(moves))
   arduino_json = json.dumps({"m": moves})
 
   with serial.Serial('/dev/ttyACM0', 115200, timeout=1) as ser:
@@ -101,7 +103,7 @@ elif len(sys.argv) > 1 and sys.argv[1] == "--solve":
   moves = data["moves"]
   arduino_json = json.dumps({"m": moves})
 
-  # VERFICATION
+  # VERIFICATION
 
   check = subprocess.run(
     ["python3", "solver/tests/verify.py", facelets, " ".join(moves)],
