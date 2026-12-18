@@ -1,0 +1,304 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1280" height="920" viewBox="0 0 1280 920" font-family="sans-serif">
+<rect width="100%" height="100%" fill="white"/>
+<text x="640" y="36" font-size="26" font-weight="bold" text-anchor="middle" fill="#111">5-Axis Cube Solver — Wiring</text>
+<rect x="520" y="58" width="300" height="62" rx="8" fill="#fff4e0" stroke="#333" stroke-width="2"/>
+<text x="670" y="84" font-size="16" text-anchor="middle" fill="#111" font-weight="bold">ATX PSU  +12V</text>
+<text x="670" y="106" font-size="13" text-anchor="middle" fill="#111" >via 5A fuse + TB-4506 terminal block</text>
+<line x1="335" y1="132" x2="335" y2="700" stroke="#7b1fa2" stroke-width="2.5" />
+<text x="335" y="126" font-size="13" text-anchor="middle" fill="#7b1fa2" font-weight="bold">DIR</text>
+<line x1="380" y1="132" x2="380" y2="720" stroke="#c62828" stroke-width="2.5" />
+<text x="380" y="126" font-size="13" text-anchor="middle" fill="#c62828" font-weight="bold">EN</text>
+<line x1="425" y1="132" x2="425" y2="740" stroke="#e65100" stroke-width="2.5" />
+<text x="425" y="126" font-size="13" text-anchor="middle" fill="#e65100" font-weight="bold">5V</text>
+<line x1="470" y1="132" x2="470" y2="760" stroke="#b71c1c" stroke-width="2.5" />
+<text x="470" y="126" font-size="13" text-anchor="middle" fill="#b71c1c" font-weight="bold">VMOT 12V</text>
+<line x1="670" y1="120" x2="670" y2="132" stroke="#b71c1c" stroke-width="2.5" />
+<line x1="470" y1="132" x2="670" y2="132" stroke="#b71c1c" stroke-width="2.5" />
+<circle cx="470" cy="132" r="4" fill="#b71c1c"/>
+<rect x="40" y="330" width="210" height="300" rx="8" fill="#e8f1fb" stroke="#333" stroke-width="2"/>
+<text x="145" y="362" font-size="19" text-anchor="middle" fill="#111" font-weight="bold">Arduino Uno</text>
+<text x="145" y="386" font-size="13" text-anchor="middle" fill="#111" >(laptop via USB)</text>
+<rect x="38" y="328" width="214" height="392" fill="white"/>
+<rect x="40" y="330" width="210" height="390" rx="8" fill="#e8f1fb" stroke="#333" stroke-width="2"/>
+<text x="145" y="362" font-size="19" text-anchor="middle" fill="#111" font-weight="bold">Arduino Uno</text>
+<text x="145" y="386" font-size="13" text-anchor="middle" fill="#111" >(laptop via USB)</text>
+<text x="228" y="435" font-size="14" text-anchor="end" fill="#111" >D2 · DIR</text>
+<circle cx="250" cy="430" r="4" fill="#333"/>
+<text x="228" y="475" font-size="14" text-anchor="end" fill="#111" >D3 · EN</text>
+<circle cx="250" cy="470" r="4" fill="#333"/>
+<text x="228" y="515" font-size="14" text-anchor="end" fill="#111" >D8 · STEP R</text>
+<circle cx="250" cy="510" r="4" fill="#333"/>
+<text x="228" y="545" font-size="14" text-anchor="end" fill="#111" >D9 · STEP L</text>
+<circle cx="250" cy="540" r="4" fill="#333"/>
+<text x="228" y="575" font-size="14" text-anchor="end" fill="#111" >D10 · STEP F</text>
+<circle cx="250" cy="570" r="4" fill="#333"/>
+<text x="228" y="605" font-size="14" text-anchor="end" fill="#111" >D11 · STEP B</text>
+<circle cx="250" cy="600" r="4" fill="#333"/>
+<text x="228" y="635" font-size="14" text-anchor="end" fill="#111" >D12 · STEP D</text>
+<circle cx="250" cy="630" r="4" fill="#333"/>
+<text x="228" y="670" font-size="14" text-anchor="end" fill="#111" >5V</text>
+<circle cx="250" cy="665" r="4" fill="#333"/>
+<text x="228" y="700" font-size="14" text-anchor="end" fill="#111" >GND</text>
+<circle cx="250" cy="695" r="4" fill="#333"/>
+<line x1="250" y1="430" x2="335" y2="430" stroke="#7b1fa2" stroke-width="2.5" />
+<circle cx="335" cy="430" r="4" fill="#7b1fa2"/>
+<line x1="250" y1="470" x2="380" y2="470" stroke="#c62828" stroke-width="2.5" />
+<circle cx="380" cy="470" r="4" fill="#c62828"/>
+<line x1="250" y1="665" x2="425" y2="665" stroke="#e65100" stroke-width="2.5" />
+<circle cx="425" cy="665" r="4" fill="#e65100"/>
+<line x1="380" y1="200" x2="398" y2="200" stroke="#c62828" stroke-width="2" />
+<polyline points="398,200 403,192 409,208 415,192 420,200" fill="none" stroke="#333" stroke-width="2"/>
+<line x1="420" y1="200" x2="425" y2="200" stroke="#e65100" stroke-width="2" />
+<circle cx="380" cy="200" r="4" fill="#c62828"/>
+<circle cx="425" cy="200" r="4" fill="#e65100"/>
+<text x="402" y="182" font-size="12" text-anchor="middle" fill="#111" >5× 10k pull-ups</text>
+<text x="402" y="222" font-size="11" text-anchor="middle" fill="#111" >(one per driver)</text>
+<line x1="250" y1="695" x2="300" y2="695" stroke="#1565c0" stroke-width="2.5" />
+<line x1="300" y1="695" x2="300" y2="858" stroke="#1565c0" stroke-width="2.5" />
+<line x1="300" y1="858" x2="1080" y2="858" stroke="#1565c0" stroke-width="2.5" />
+<text x="690" y="882" font-size="14" text-anchor="middle" fill="#1565c0" font-weight="bold">Common GND — PSU ground returns via 3 parallel Dupont branches into the BLUE rail</text>
+<line x1="820" y1="89" x2="1080" y2="89" stroke="#1565c0" stroke-width="2" stroke-dasharray="6 4"/>
+<line x1="1080" y1="89" x2="1080" y2="858" stroke="#1565c0" stroke-width="2" stroke-dasharray="6 4"/>
+<circle cx="1080" cy="858" r="4" fill="#1565c0"/>
+<text x="950" y="80" font-size="12" text-anchor="middle" fill="#1565c0" >PSU GND</text>
+<rect x="540" y="150" width="250" height="112" rx="8" fill="#f4f6f8" stroke="#333" stroke-width="2"/>
+<text x="665" y="174" font-size="16" text-anchor="middle" fill="#111" font-weight="bold">A4988 — R</text>
+<text x="665" y="254" font-size="11" text-anchor="middle" fill="#555" >100µF across VMOT/GND</text>
+<text x="548" y="172" font-size="11" text-anchor="start" fill="#111" >STEP</text>
+<circle cx="540" cy="168" r="4" fill="#333"/>
+<text x="548" y="192" font-size="11" text-anchor="start" fill="#111" >DIR</text>
+<circle cx="540" cy="188" r="4" fill="#333"/>
+<text x="548" y="212" font-size="11" text-anchor="start" fill="#111" >EN</text>
+<circle cx="540" cy="208" r="4" fill="#333"/>
+<text x="548" y="232" font-size="11" text-anchor="start" fill="#111" >VDD+SLEEP+RESET</text>
+<circle cx="540" cy="228" r="4" fill="#333"/>
+<text x="548" y="252" font-size="11" text-anchor="start" fill="#111" >VMOT</text>
+<circle cx="540" cy="248" r="4" fill="#333"/>
+<line x1="250" y1="510" x2="272" y2="510" stroke="#2e7d32" stroke-width="2" />
+<line x1="272" y1="510" x2="272" y2="168" stroke="#2e7d32" stroke-width="2" />
+<line x1="272" y1="168" x2="540" y2="168" stroke="#2e7d32" stroke-width="2" />
+<line x1="335" y1="188" x2="540" y2="188" stroke="#7b1fa2" stroke-width="2" />
+<circle cx="335" cy="188" r="4" fill="#7b1fa2"/>
+<line x1="380" y1="208" x2="540" y2="208" stroke="#c62828" stroke-width="2" />
+<circle cx="380" cy="208" r="4" fill="#c62828"/>
+<line x1="425" y1="228" x2="540" y2="228" stroke="#e65100" stroke-width="2" />
+<circle cx="425" cy="228" r="4" fill="#e65100"/>
+<line x1="470" y1="248" x2="540" y2="248" stroke="#b71c1c" stroke-width="2" />
+<circle cx="470" cy="248" r="4" fill="#b71c1c"/>
+<line x1="560" y1="262" x2="560" y2="858" stroke="#1565c0" stroke-width="1.6" />
+<circle cx="560" cy="858" r="4" fill="#1565c0"/>
+<text x="556" y="276" font-size="10" text-anchor="end" fill="#1565c0" >GND</text>
+<rect x="900" y="150" width="230" height="112" rx="8" fill="#eef7ee" stroke="#333" stroke-width="2"/>
+<text x="1015" y="180" font-size="16" text-anchor="middle" fill="#111" font-weight="bold">NEMA 17 — R</text>
+<text x="1015" y="206" font-size="12" text-anchor="middle" fill="#111" >direct drive to gripper</text>
+<text x="1015" y="230" font-size="12" text-anchor="middle" fill="#111" >coil 1: Black / Green</text>
+<text x="1015" y="248" font-size="12" text-anchor="middle" fill="#111" >coil 2: Blue / Red</text>
+<line x1="790" y1="178" x2="900" y2="178" stroke="#333" stroke-width="2" />
+<circle cx="790" cy="178" r="4" fill="#333"/>
+<circle cx="900" cy="178" r="4" fill="#333"/>
+<text x="796" y="174" font-size="11" text-anchor="start" fill="#111" >1A</text>
+<line x1="790" y1="198" x2="900" y2="198" stroke="#333" stroke-width="2" />
+<circle cx="790" cy="198" r="4" fill="#333"/>
+<circle cx="900" cy="198" r="4" fill="#333"/>
+<text x="796" y="194" font-size="11" text-anchor="start" fill="#111" >1B</text>
+<line x1="790" y1="218" x2="900" y2="218" stroke="#333" stroke-width="2" />
+<circle cx="790" cy="218" r="4" fill="#333"/>
+<circle cx="900" cy="218" r="4" fill="#333"/>
+<text x="796" y="214" font-size="11" text-anchor="start" fill="#111" >2A</text>
+<line x1="790" y1="238" x2="900" y2="238" stroke="#333" stroke-width="2" />
+<circle cx="790" cy="238" r="4" fill="#333"/>
+<circle cx="900" cy="238" r="4" fill="#333"/>
+<text x="796" y="234" font-size="11" text-anchor="start" fill="#111" >2B</text>
+<rect x="540" y="278" width="250" height="112" rx="8" fill="#f4f6f8" stroke="#333" stroke-width="2"/>
+<text x="665" y="302" font-size="16" text-anchor="middle" fill="#111" font-weight="bold">A4988 — L</text>
+<text x="665" y="382" font-size="11" text-anchor="middle" fill="#555" >100µF across VMOT/GND</text>
+<text x="548" y="300" font-size="11" text-anchor="start" fill="#111" >STEP</text>
+<circle cx="540" cy="296" r="4" fill="#333"/>
+<text x="548" y="320" font-size="11" text-anchor="start" fill="#111" >DIR</text>
+<circle cx="540" cy="316" r="4" fill="#333"/>
+<text x="548" y="340" font-size="11" text-anchor="start" fill="#111" >EN</text>
+<circle cx="540" cy="336" r="4" fill="#333"/>
+<text x="548" y="360" font-size="11" text-anchor="start" fill="#111" >VDD+SLEEP+RESET</text>
+<circle cx="540" cy="356" r="4" fill="#333"/>
+<text x="548" y="380" font-size="11" text-anchor="start" fill="#111" >VMOT</text>
+<circle cx="540" cy="376" r="4" fill="#333"/>
+<line x1="250" y1="540" x2="279" y2="540" stroke="#2e7d32" stroke-width="2" />
+<line x1="279" y1="540" x2="279" y2="296" stroke="#2e7d32" stroke-width="2" />
+<line x1="279" y1="296" x2="540" y2="296" stroke="#2e7d32" stroke-width="2" />
+<line x1="335" y1="316" x2="540" y2="316" stroke="#7b1fa2" stroke-width="2" />
+<circle cx="335" cy="316" r="4" fill="#7b1fa2"/>
+<line x1="380" y1="336" x2="540" y2="336" stroke="#c62828" stroke-width="2" />
+<circle cx="380" cy="336" r="4" fill="#c62828"/>
+<line x1="425" y1="356" x2="540" y2="356" stroke="#e65100" stroke-width="2" />
+<circle cx="425" cy="356" r="4" fill="#e65100"/>
+<line x1="470" y1="376" x2="540" y2="376" stroke="#b71c1c" stroke-width="2" />
+<circle cx="470" cy="376" r="4" fill="#b71c1c"/>
+<line x1="578" y1="390" x2="578" y2="858" stroke="#1565c0" stroke-width="1.6" />
+<circle cx="578" cy="858" r="4" fill="#1565c0"/>
+<text x="574" y="404" font-size="10" text-anchor="end" fill="#1565c0" >GND</text>
+<rect x="900" y="278" width="230" height="112" rx="8" fill="#eef7ee" stroke="#333" stroke-width="2"/>
+<text x="1015" y="308" font-size="16" text-anchor="middle" fill="#111" font-weight="bold">NEMA 17 — L</text>
+<text x="1015" y="334" font-size="12" text-anchor="middle" fill="#111" >direct drive to gripper</text>
+<text x="1015" y="358" font-size="12" text-anchor="middle" fill="#111" >coil 1: Black / Green</text>
+<text x="1015" y="376" font-size="12" text-anchor="middle" fill="#111" >coil 2: Blue / Red</text>
+<line x1="790" y1="306" x2="900" y2="306" stroke="#333" stroke-width="2" />
+<circle cx="790" cy="306" r="4" fill="#333"/>
+<circle cx="900" cy="306" r="4" fill="#333"/>
+<text x="796" y="302" font-size="11" text-anchor="start" fill="#111" >1A</text>
+<line x1="790" y1="326" x2="900" y2="326" stroke="#333" stroke-width="2" />
+<circle cx="790" cy="326" r="4" fill="#333"/>
+<circle cx="900" cy="326" r="4" fill="#333"/>
+<text x="796" y="322" font-size="11" text-anchor="start" fill="#111" >1B</text>
+<line x1="790" y1="346" x2="900" y2="346" stroke="#333" stroke-width="2" />
+<circle cx="790" cy="346" r="4" fill="#333"/>
+<circle cx="900" cy="346" r="4" fill="#333"/>
+<text x="796" y="342" font-size="11" text-anchor="start" fill="#111" >2A</text>
+<line x1="790" y1="366" x2="900" y2="366" stroke="#333" stroke-width="2" />
+<circle cx="790" cy="366" r="4" fill="#333"/>
+<circle cx="900" cy="366" r="4" fill="#333"/>
+<text x="796" y="362" font-size="11" text-anchor="start" fill="#111" >2B</text>
+<rect x="540" y="406" width="250" height="112" rx="8" fill="#f4f6f8" stroke="#333" stroke-width="2"/>
+<text x="665" y="430" font-size="16" text-anchor="middle" fill="#111" font-weight="bold">A4988 — F</text>
+<text x="665" y="510" font-size="11" text-anchor="middle" fill="#555" >100µF across VMOT/GND</text>
+<text x="548" y="428" font-size="11" text-anchor="start" fill="#111" >STEP</text>
+<circle cx="540" cy="424" r="4" fill="#333"/>
+<text x="548" y="448" font-size="11" text-anchor="start" fill="#111" >DIR</text>
+<circle cx="540" cy="444" r="4" fill="#333"/>
+<text x="548" y="468" font-size="11" text-anchor="start" fill="#111" >EN</text>
+<circle cx="540" cy="464" r="4" fill="#333"/>
+<text x="548" y="488" font-size="11" text-anchor="start" fill="#111" >VDD+SLEEP+RESET</text>
+<circle cx="540" cy="484" r="4" fill="#333"/>
+<text x="548" y="508" font-size="11" text-anchor="start" fill="#111" >VMOT</text>
+<circle cx="540" cy="504" r="4" fill="#333"/>
+<line x1="250" y1="570" x2="286" y2="570" stroke="#2e7d32" stroke-width="2" />
+<line x1="286" y1="570" x2="286" y2="424" stroke="#2e7d32" stroke-width="2" />
+<line x1="286" y1="424" x2="540" y2="424" stroke="#2e7d32" stroke-width="2" />
+<line x1="335" y1="444" x2="540" y2="444" stroke="#7b1fa2" stroke-width="2" />
+<circle cx="335" cy="444" r="4" fill="#7b1fa2"/>
+<line x1="380" y1="464" x2="540" y2="464" stroke="#c62828" stroke-width="2" />
+<circle cx="380" cy="464" r="4" fill="#c62828"/>
+<line x1="425" y1="484" x2="540" y2="484" stroke="#e65100" stroke-width="2" />
+<circle cx="425" cy="484" r="4" fill="#e65100"/>
+<line x1="470" y1="504" x2="540" y2="504" stroke="#b71c1c" stroke-width="2" />
+<circle cx="470" cy="504" r="4" fill="#b71c1c"/>
+<line x1="596" y1="518" x2="596" y2="858" stroke="#1565c0" stroke-width="1.6" />
+<circle cx="596" cy="858" r="4" fill="#1565c0"/>
+<text x="592" y="532" font-size="10" text-anchor="end" fill="#1565c0" >GND</text>
+<rect x="900" y="406" width="230" height="112" rx="8" fill="#eef7ee" stroke="#333" stroke-width="2"/>
+<text x="1015" y="436" font-size="16" text-anchor="middle" fill="#111" font-weight="bold">NEMA 17 — F</text>
+<text x="1015" y="462" font-size="12" text-anchor="middle" fill="#111" >direct drive to gripper</text>
+<text x="1015" y="486" font-size="12" text-anchor="middle" fill="#111" >coil 1: Black / Green</text>
+<text x="1015" y="504" font-size="12" text-anchor="middle" fill="#111" >coil 2: Blue / Red</text>
+<line x1="790" y1="434" x2="900" y2="434" stroke="#333" stroke-width="2" />
+<circle cx="790" cy="434" r="4" fill="#333"/>
+<circle cx="900" cy="434" r="4" fill="#333"/>
+<text x="796" y="430" font-size="11" text-anchor="start" fill="#111" >1A</text>
+<line x1="790" y1="454" x2="900" y2="454" stroke="#333" stroke-width="2" />
+<circle cx="790" cy="454" r="4" fill="#333"/>
+<circle cx="900" cy="454" r="4" fill="#333"/>
+<text x="796" y="450" font-size="11" text-anchor="start" fill="#111" >1B</text>
+<line x1="790" y1="474" x2="900" y2="474" stroke="#333" stroke-width="2" />
+<circle cx="790" cy="474" r="4" fill="#333"/>
+<circle cx="900" cy="474" r="4" fill="#333"/>
+<text x="796" y="470" font-size="11" text-anchor="start" fill="#111" >2A</text>
+<line x1="790" y1="494" x2="900" y2="494" stroke="#333" stroke-width="2" />
+<circle cx="790" cy="494" r="4" fill="#333"/>
+<circle cx="900" cy="494" r="4" fill="#333"/>
+<text x="796" y="490" font-size="11" text-anchor="start" fill="#111" >2B</text>
+<rect x="540" y="534" width="250" height="112" rx="8" fill="#f4f6f8" stroke="#333" stroke-width="2"/>
+<text x="665" y="558" font-size="16" text-anchor="middle" fill="#111" font-weight="bold">A4988 — B</text>
+<text x="665" y="638" font-size="11" text-anchor="middle" fill="#555" >100µF across VMOT/GND</text>
+<text x="548" y="556" font-size="11" text-anchor="start" fill="#111" >STEP</text>
+<circle cx="540" cy="552" r="4" fill="#333"/>
+<text x="548" y="576" font-size="11" text-anchor="start" fill="#111" >DIR</text>
+<circle cx="540" cy="572" r="4" fill="#333"/>
+<text x="548" y="596" font-size="11" text-anchor="start" fill="#111" >EN</text>
+<circle cx="540" cy="592" r="4" fill="#333"/>
+<text x="548" y="616" font-size="11" text-anchor="start" fill="#111" >VDD+SLEEP+RESET</text>
+<circle cx="540" cy="612" r="4" fill="#333"/>
+<text x="548" y="636" font-size="11" text-anchor="start" fill="#111" >VMOT</text>
+<circle cx="540" cy="632" r="4" fill="#333"/>
+<line x1="250" y1="600" x2="293" y2="600" stroke="#2e7d32" stroke-width="2" />
+<line x1="293" y1="600" x2="293" y2="552" stroke="#2e7d32" stroke-width="2" />
+<line x1="293" y1="552" x2="540" y2="552" stroke="#2e7d32" stroke-width="2" />
+<line x1="335" y1="572" x2="540" y2="572" stroke="#7b1fa2" stroke-width="2" />
+<circle cx="335" cy="572" r="4" fill="#7b1fa2"/>
+<line x1="380" y1="592" x2="540" y2="592" stroke="#c62828" stroke-width="2" />
+<circle cx="380" cy="592" r="4" fill="#c62828"/>
+<line x1="425" y1="612" x2="540" y2="612" stroke="#e65100" stroke-width="2" />
+<circle cx="425" cy="612" r="4" fill="#e65100"/>
+<line x1="470" y1="632" x2="540" y2="632" stroke="#b71c1c" stroke-width="2" />
+<circle cx="470" cy="632" r="4" fill="#b71c1c"/>
+<line x1="614" y1="646" x2="614" y2="858" stroke="#1565c0" stroke-width="1.6" />
+<circle cx="614" cy="858" r="4" fill="#1565c0"/>
+<text x="610" y="660" font-size="10" text-anchor="end" fill="#1565c0" >GND</text>
+<rect x="900" y="534" width="230" height="112" rx="8" fill="#eef7ee" stroke="#333" stroke-width="2"/>
+<text x="1015" y="564" font-size="16" text-anchor="middle" fill="#111" font-weight="bold">NEMA 17 — B</text>
+<text x="1015" y="590" font-size="12" text-anchor="middle" fill="#111" >direct drive to gripper</text>
+<text x="1015" y="614" font-size="12" text-anchor="middle" fill="#111" >coil 1: Black / Green</text>
+<text x="1015" y="632" font-size="12" text-anchor="middle" fill="#111" >coil 2: Blue / Red</text>
+<line x1="790" y1="562" x2="900" y2="562" stroke="#333" stroke-width="2" />
+<circle cx="790" cy="562" r="4" fill="#333"/>
+<circle cx="900" cy="562" r="4" fill="#333"/>
+<text x="796" y="558" font-size="11" text-anchor="start" fill="#111" >1A</text>
+<line x1="790" y1="582" x2="900" y2="582" stroke="#333" stroke-width="2" />
+<circle cx="790" cy="582" r="4" fill="#333"/>
+<circle cx="900" cy="582" r="4" fill="#333"/>
+<text x="796" y="578" font-size="11" text-anchor="start" fill="#111" >1B</text>
+<line x1="790" y1="602" x2="900" y2="602" stroke="#333" stroke-width="2" />
+<circle cx="790" cy="602" r="4" fill="#333"/>
+<circle cx="900" cy="602" r="4" fill="#333"/>
+<text x="796" y="598" font-size="11" text-anchor="start" fill="#111" >2A</text>
+<line x1="790" y1="622" x2="900" y2="622" stroke="#333" stroke-width="2" />
+<circle cx="790" cy="622" r="4" fill="#333"/>
+<circle cx="900" cy="622" r="4" fill="#333"/>
+<text x="796" y="618" font-size="11" text-anchor="start" fill="#111" >2B</text>
+<rect x="540" y="662" width="250" height="112" rx="8" fill="#f4f6f8" stroke="#333" stroke-width="2"/>
+<text x="665" y="686" font-size="16" text-anchor="middle" fill="#111" font-weight="bold">A4988 — D</text>
+<text x="665" y="766" font-size="11" text-anchor="middle" fill="#555" >100µF across VMOT/GND</text>
+<text x="548" y="684" font-size="11" text-anchor="start" fill="#111" >STEP</text>
+<circle cx="540" cy="680" r="4" fill="#333"/>
+<text x="548" y="704" font-size="11" text-anchor="start" fill="#111" >DIR</text>
+<circle cx="540" cy="700" r="4" fill="#333"/>
+<text x="548" y="724" font-size="11" text-anchor="start" fill="#111" >EN</text>
+<circle cx="540" cy="720" r="4" fill="#333"/>
+<text x="548" y="744" font-size="11" text-anchor="start" fill="#111" >VDD+SLEEP+RESET</text>
+<circle cx="540" cy="740" r="4" fill="#333"/>
+<text x="548" y="764" font-size="11" text-anchor="start" fill="#111" >VMOT</text>
+<circle cx="540" cy="760" r="4" fill="#333"/>
+<line x1="250" y1="630" x2="300" y2="630" stroke="#2e7d32" stroke-width="2" />
+<line x1="300" y1="630" x2="300" y2="680" stroke="#2e7d32" stroke-width="2" />
+<line x1="300" y1="680" x2="540" y2="680" stroke="#2e7d32" stroke-width="2" />
+<line x1="335" y1="700" x2="540" y2="700" stroke="#7b1fa2" stroke-width="2" />
+<circle cx="335" cy="700" r="4" fill="#7b1fa2"/>
+<line x1="380" y1="720" x2="540" y2="720" stroke="#c62828" stroke-width="2" />
+<circle cx="380" cy="720" r="4" fill="#c62828"/>
+<line x1="425" y1="740" x2="540" y2="740" stroke="#e65100" stroke-width="2" />
+<circle cx="425" cy="740" r="4" fill="#e65100"/>
+<line x1="470" y1="760" x2="540" y2="760" stroke="#b71c1c" stroke-width="2" />
+<circle cx="470" cy="760" r="4" fill="#b71c1c"/>
+<line x1="632" y1="774" x2="632" y2="858" stroke="#1565c0" stroke-width="1.6" />
+<circle cx="632" cy="858" r="4" fill="#1565c0"/>
+<text x="628" y="788" font-size="10" text-anchor="end" fill="#1565c0" >GND</text>
+<rect x="900" y="662" width="230" height="112" rx="8" fill="#eef7ee" stroke="#333" stroke-width="2"/>
+<text x="1015" y="692" font-size="16" text-anchor="middle" fill="#111" font-weight="bold">NEMA 17 — D</text>
+<text x="1015" y="718" font-size="12" text-anchor="middle" fill="#111" >direct drive to gripper</text>
+<text x="1015" y="742" font-size="12" text-anchor="middle" fill="#111" >coil 1: Black / Green</text>
+<text x="1015" y="760" font-size="12" text-anchor="middle" fill="#111" >coil 2: Blue / Red</text>
+<line x1="790" y1="690" x2="900" y2="690" stroke="#333" stroke-width="2" />
+<circle cx="790" cy="690" r="4" fill="#333"/>
+<circle cx="900" cy="690" r="4" fill="#333"/>
+<text x="796" y="686" font-size="11" text-anchor="start" fill="#111" >1A</text>
+<line x1="790" y1="710" x2="900" y2="710" stroke="#333" stroke-width="2" />
+<circle cx="790" cy="710" r="4" fill="#333"/>
+<circle cx="900" cy="710" r="4" fill="#333"/>
+<text x="796" y="706" font-size="11" text-anchor="start" fill="#111" >1B</text>
+<line x1="790" y1="730" x2="900" y2="730" stroke="#333" stroke-width="2" />
+<circle cx="790" cy="730" r="4" fill="#333"/>
+<circle cx="900" cy="730" r="4" fill="#333"/>
+<text x="796" y="726" font-size="11" text-anchor="start" fill="#111" >2A</text>
+<line x1="790" y1="750" x2="900" y2="750" stroke="#333" stroke-width="2" />
+<circle cx="790" cy="750" r="4" fill="#333"/>
+<circle cx="900" cy="750" r="4" fill="#333"/>
+<text x="796" y="746" font-size="11" text-anchor="start" fill="#111" >2B</text>
+</svg>
